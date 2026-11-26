@@ -12,4 +12,4 @@ Full store (390 AI tools): https://jdawgsindustries.com/
 
 No ads. We never sell your information.
 
-© J-Dawgs Industries
+© J-Dawgs Industries LLC
